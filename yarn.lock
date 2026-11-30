@@ -316,15 +316,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@codemirror/commands@npm:^6.11.1":
-  version: 6.11.1
-  resolution: "@codemirror/commands@npm:6.11.1"
+"@codemirror/commands@npm:^6.11.2":
+  version: 6.11.2
+  resolution: "@codemirror/commands@npm:6.11.2"
   dependencies:
     "@codemirror/language": "npm:^6.0.0"
     "@codemirror/state": "npm:^6.7.0"
     "@codemirror/view": "npm:^6.27.0"
     "@lezer/common": "npm:^1.1.0"
-  checksum: 10/4eba3c678e3e58a0d0bdd83a1a0040dae7d38f64a7c6b357b81d458db2e8815fb5e7e3bb5fa59257d93e74fa460ad07cd4eb25d3986670d90c7ee263fe6ab46a
+  checksum: 10/9a0e5a7e34c25fed1ef04dff5f6b251f120813c22887299cf71d714543771cb4125fb81416ccdf415e79a770f211c6ecf20aeaa574cd1870a8ef0e0479bdfc28
   languageName: node
   linkType: hard
 
@@ -370,15 +370,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.42.0, @codemirror/view@npm:^6.43.15":
-  version: 6.43.15
-  resolution: "@codemirror/view@npm:6.43.15"
+"@codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.42.0, @codemirror/view@npm:^6.44.0":
+  version: 6.44.2
+  resolution: "@codemirror/view@npm:6.44.2"
   dependencies:
     "@codemirror/state": "npm:^6.7.0"
     crelt: "npm:^1.0.6"
     style-mod: "npm:^4.1.0"
     w3c-keyname: "npm:^2.2.4"
-  checksum: 10/9385747b04f514249f948334aaa02d8a2465bb13d042e6ac61fbeb41eba85f247bff32db465dbf73ae18fa9ec77d5791eef97de16a35e07fbba09d1f7eb08f99
+  checksum: 10/6f2905147e58b15a8ccff7c33111de7478a9a1c98adf9ff2aea7b5abcfdd830141b844b5e980f700ca99f584379390337416bdba99f5a19955826c52327350a0
   languageName: node
   linkType: hard
 
@@ -1102,10 +1102,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lezer/common@npm:^1.0.0, @lezer/common@npm:^1.1.0, @lezer/common@npm:^1.3.0, @lezer/common@npm:^1.5.0, @lezer/common@npm:^1.5.6":
-  version: 1.5.6
-  resolution: "@lezer/common@npm:1.5.6"
-  checksum: 10/d7b58f93e28627cab3edc1f3ec8a35e5a7363f090b4eb62ba3497784943b0901bdda3d10e5b079a9a6cb1f5b0882cf8c682375f00b678fb4679b346976ac303c
+"@lezer/common@npm:^1.0.0, @lezer/common@npm:^1.1.0, @lezer/common@npm:^1.3.0, @lezer/common@npm:^1.5.0, @lezer/common@npm:^1.5.7":
+  version: 1.5.7
+  resolution: "@lezer/common@npm:1.5.7"
+  checksum: 10/b3e1aa87dfea9d19afeb2994d68abc6157287a80ad5569ef86b5491095476beba2ee11a6e3c4477d97b7638b2bc3b2b70d31d6d403fab0c6aac4d426a0a390d4
   languageName: node
   linkType: hard
 
@@ -1130,12 +1130,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lezer/lr@npm:^1.0.0, @lezer/lr@npm:^1.3.0, @lezer/lr@npm:^1.4.12":
-  version: 1.4.12
-  resolution: "@lezer/lr@npm:1.4.12"
+"@lezer/lr@npm:^1.0.0, @lezer/lr@npm:^1.3.0, @lezer/lr@npm:^1.4.13":
+  version: 1.4.13
+  resolution: "@lezer/lr@npm:1.4.13"
   dependencies:
     "@lezer/common": "npm:^1.0.0"
-  checksum: 10/1dada93114ffff0554a2f0f085d51e299ebb01dd3750dacd16683243aff32653fe8cd0f84370d82af7bde24c2b0dd7f8e826b43df2375ca37598d2d48929361a
+  checksum: 10/1c8658d6dd7cd4bd9c2d39c4e853c96dc3a1d631a052e30a396596a8f21c111cc1a3597685d42c1f8b1e282fc143d3a7b42dde3357e486c64ed30c4ccfbd5e0a
   languageName: node
   linkType: hard
 
@@ -1784,7 +1784,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vitest: "npm:^5.1.1"
   languageName: unknown
   linkType: soft
@@ -1807,7 +1807,7 @@ __metadata:
     "@codemirror/language": "npm:^6.13.1"
     "@lezer/generator": "npm:^1.8.1"
     "@lezer/highlight": "npm:^1.2.5"
-    "@lezer/lr": "npm:^1.4.12"
+    "@lezer/lr": "npm:^1.4.13"
     "@seljs-internal/tsconfig": "workspace:^"
     eslint: "npm:^10.15.0"
     prettier: "npm:^3.10.1"
@@ -1834,7 +1834,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vitest: "npm:^5.1.1"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -1874,7 +1874,7 @@ __metadata:
     eslint: "npm:^10.15.0"
     prettier: "npm:^3.10.1"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vitest: "npm:^5.1.1"
     zod: "npm:^4.6.7"
   languageName: unknown
@@ -1906,7 +1906,7 @@ __metadata:
     storybook: "npm:^10.6.9"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vite: "npm:^8.3.8"
     vitest: "npm:^5.1.1"
     zod: "npm:^4.6.7"
@@ -1923,12 +1923,12 @@ __metadata:
     "@abinnovision/eslint-config-base": "npm:^3.4.2"
     "@abinnovision/prettier-config": "npm:^2.2.0"
     "@codemirror/autocomplete": "npm:^6.20.4"
-    "@codemirror/commands": "npm:^6.11.1"
+    "@codemirror/commands": "npm:^6.11.2"
     "@codemirror/language": "npm:^6.13.1"
     "@codemirror/lint": "npm:^6.9.8"
     "@codemirror/state": "npm:^6.7.6"
-    "@codemirror/view": "npm:^6.43.15"
-    "@lezer/common": "npm:^1.5.6"
+    "@codemirror/view": "npm:^6.44.0"
+    "@lezer/common": "npm:^1.5.7"
     "@lezer/highlight": "npm:^1.2.5"
     "@seljs-internal/tsconfig": "workspace:^"
     "@seljs/cel-lezer": "workspace:*"
@@ -1958,7 +1958,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vitest: "npm:^5.1.1"
   languageName: unknown
   linkType: soft
@@ -2002,11 +2002,11 @@ __metadata:
     concurrently: "npm:^10.0.6"
     debug: "npm:^4.4.3"
     eslint: "npm:^10.15.0"
-    ox: "npm:^1.8.19"
+    ox: "npm:^1.8.21"
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.4"
+    viem: "npm:^2.58.6"
     vitest: "npm:^5.1.1"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -5171,9 +5171,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ox@npm:^1.8.19, ox@npm:^1.8.8":
-  version: 1.8.20
-  resolution: "ox@npm:1.8.20"
+"ox@npm:^1.8.21, ox@npm:^1.8.8":
+  version: 1.9.0
+  resolution: "ox@npm:1.9.0"
   dependencies:
     "@adraffy/ens-normalize.ts": "npm:^1.0.0"
     "@noble/ciphers": "npm:^2.2.0"
@@ -5190,7 +5190,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10/da4055fa5e7105a4fd88063f1024f5481f39edb5e1cf0ce67c88cf5102887db8261c18bc3006c7ca75e25cba8794d2a30f38436e3469c4c331e1bdf655f5fbf9
+  checksum: 10/67f366b901c10b9c1e86b9b667c6bba46153f5562c8e711f75f08c34f0a7207bf752cf166ec2d22b6405029aeaeded5d986327d18289ff5627a7a2fd2b4e5e7b
   languageName: node
   linkType: hard
 
@@ -6592,9 +6592,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"viem@npm:^2.58.4":
-  version: 2.58.4
-  resolution: "viem@npm:2.58.4"
+"viem@npm:^2.58.6":
+  version: 2.58.6
+  resolution: "viem@npm:2.58.6"
   dependencies:
     "@noble/curves": "npm:1.9.1"
     "@noble/hashes": "npm:1.8.0"
@@ -6612,7 +6612,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/a1f4c24677685c3fef859c8ff08f7edb79006d61c7477ae61a0c99c5c260dd42eeb65b6c87339972b4f4760c4dfe279c6cd7376169a485fbeb6fbc8cb1eddeb6
+  checksum: 10/32d1b108802e9738a1e51c393cf8682cb34e31b77b0f0b21ecc3a2c54dc4c343ceb9da55db9a959129585dac33393fc6e58db2bc505a9ecc26da9b4e5b80612f
   languageName: node
   linkType: hard
 
