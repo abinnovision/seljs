@@ -1784,7 +1784,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -1834,7 +1834,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -1874,7 +1874,7 @@ __metadata:
     eslint: "npm:^10.15.0"
     prettier: "npm:^3.10.1"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   languageName: unknown
@@ -1906,7 +1906,7 @@ __metadata:
     storybook: "npm:^10.6.9"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vite: "npm:^8.3.8"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
@@ -1958,7 +1958,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -2006,7 +2006,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.7"
+    viem: "npm:^2.58.8"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -6592,9 +6592,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"viem@npm:^2.58.7":
-  version: 2.58.7
-  resolution: "viem@npm:2.58.7"
+"viem@npm:^2.58.8":
+  version: 2.58.8
+  resolution: "viem@npm:2.58.8"
   dependencies:
     "@noble/curves": "npm:1.9.1"
     "@noble/hashes": "npm:1.8.0"
@@ -6612,7 +6612,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/991bab5d16c693ad44c51bef01e05e966ec6126ec1fa554c07db0da323785744aac7f5ebe4b43413839f4b0c9fa69d86514fc3c3afd1119c93e705e8793d6f04
+  checksum: 10/24cc4b213844f7c9b6d48a5446b9b29d91d542c2237283007cccc22d482b8d2aa9c0a9d56d1e82142c1f75df1eab7f58cc3dfc21052bec04ece64f29a324295b
   languageName: node
   linkType: hard
 
