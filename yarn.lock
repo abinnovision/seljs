@@ -2123,7 +2123,7 @@ __metadata:
     concurrently: "npm:^10.0.6"
     debug: "npm:^4.4.3"
     eslint: "npm:^10.15.0"
-    ox: "npm:^1.8.21"
+    ox: "npm:^1.9.1"
     prettier: "npm:^3.10.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
@@ -5299,9 +5299,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ox@npm:^1.8.21, ox@npm:^1.8.8":
-  version: 1.9.0
-  resolution: "ox@npm:1.9.0"
+"ox@npm:^1.8.8, ox@npm:^1.9.1":
+  version: 1.9.1
+  resolution: "ox@npm:1.9.1"
   dependencies:
     "@adraffy/ens-normalize.ts": "npm:^1.0.0"
     "@noble/ciphers": "npm:^2.2.0"
@@ -5318,7 +5318,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10/67f366b901c10b9c1e86b9b667c6bba46153f5562c8e711f75f08c34f0a7207bf752cf166ec2d22b6405029aeaeded5d986327d18289ff5627a7a2fd2b4e5e7b
+  checksum: 10/20025aa85c23a9d38d0622df59a6a7e94e839f4fcd66a46cb5bb8d4012b769c84416bbd8d05875c84f6024aacedd0fefa88ff1dced7a6fc523bc5cd901015cd7
   languageName: node
   linkType: hard
 
