@@ -65,7 +65,7 @@
 		"@seljs-internal/fixtures": "workspace:*",
 		"@seljs-internal/tsconfig": "workspace:^",
 		"@types/debug": "^4.1.13",
-		"concurrently": "^10.0.6",
+		"concurrently": "^10.1.0",
 		"eslint": "^10.16.0",
 		"prettier": "^3.10.1",
 		"tsdown": "^0.22.14",
