@@ -47,7 +47,7 @@
 		"concurrently": "^10.1.0",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.6.3",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"publint": "^0.3.25",
 		"rimraf": "^6.1.4",
 		"sort-package-json": "^4.1.0",
