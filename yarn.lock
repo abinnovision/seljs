@@ -1687,7 +1687,7 @@ __metadata:
     prettier: "npm:^3.10.2"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -1737,7 +1737,7 @@ __metadata:
     prettier: "npm:^3.10.2"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -1777,7 +1777,7 @@ __metadata:
     eslint: "npm:^10.16.0"
     prettier: "npm:^3.10.2"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   languageName: unknown
@@ -1809,7 +1809,7 @@ __metadata:
     storybook: "npm:^11.0.1"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vite: "npm:^8.4.1"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
@@ -1861,7 +1861,7 @@ __metadata:
     prettier: "npm:^3.10.2"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -1905,11 +1905,11 @@ __metadata:
     concurrently: "npm:^10.1.0"
     debug: "npm:^4.4.3"
     eslint: "npm:^10.16.0"
-    ox: "npm:^1.9.1"
+    ox: "npm:^1.9.3"
     prettier: "npm:^3.10.2"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.8"
+    viem: "npm:^2.58.10"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -4664,9 +4664,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ox@npm:^1.8.8, ox@npm:^1.9.1":
-  version: 1.9.1
-  resolution: "ox@npm:1.9.1"
+"ox@npm:^1.8.8, ox@npm:^1.9.3":
+  version: 1.9.3
+  resolution: "ox@npm:1.9.3"
   dependencies:
     "@adraffy/ens-normalize.ts": "npm:^1.0.0"
     "@noble/ciphers": "npm:^2.2.0"
@@ -4683,7 +4683,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10/20025aa85c23a9d38d0622df59a6a7e94e839f4fcd66a46cb5bb8d4012b769c84416bbd8d05875c84f6024aacedd0fefa88ff1dced7a6fc523bc5cd901015cd7
+  checksum: 10/9235cd78e12254694ed122944bc28fdeb0e5b6e9769a668c2d49c4e132eb45bdbc9894e7c1a45c46b326befde1fe19c1ed135ff45c508a9802fbdcc2ea5d2716
   languageName: node
   linkType: hard
 
@@ -5923,9 +5923,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"viem@npm:^2.58.8":
-  version: 2.58.8
-  resolution: "viem@npm:2.58.8"
+"viem@npm:^2.58.10":
+  version: 2.58.10
+  resolution: "viem@npm:2.58.10"
   dependencies:
     "@noble/curves": "npm:1.9.1"
     "@noble/hashes": "npm:1.8.0"
@@ -5934,7 +5934,7 @@ __metadata:
     abitype: "npm:1.2.3"
     isows: "npm:1.0.7"
     ox: "npm:0.14.67"
-    ws: "npm:8.21.0"
+    ws: "npm:8.23.1"
   peerDependencies:
     mppx: ">=0.17.0"
     typescript: ">=5.0.4"
@@ -5943,7 +5943,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/24cc4b213844f7c9b6d48a5446b9b29d91d542c2237283007cccc22d482b8d2aa9c0a9d56d1e82142c1f75df1eab7f58cc3dfc21052bec04ece64f29a324295b
+  checksum: 10/1f8f22bf3bdcdbae7a860b0a1ea2d70984e1f94ecdb7e9373e3662843fbde396b75bc1213da8cc0a2db5f5c05034d7806252b4eb243ebdbf191d803f565a433f
   languageName: node
   linkType: hard
 
@@ -6158,9 +6158,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.21.0":
-  version: 8.21.0
-  resolution: "ws@npm:8.21.0"
+"ws@npm:8.23.1":
+  version: 8.23.1
+  resolution: "ws@npm:8.23.1"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -6169,7 +6169,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10/088411956432c8f876158409d5a285cb9ad1382f593391f51d3a599bd0a5b277f876609ebd00fc3596321c4a4c9064d6fffe1ebad960e8ea7fd9ae25324f35c2
+  checksum: 10/298cbfe36403a85d5bba2fc1dbf389c32d30b206450bfebd27ae3d2b3f137d5d67c35615e8cc027391ce7238669f0883bce32c8489c7c2f7fe724c38023d66c2
   languageName: node
   linkType: hard
 
