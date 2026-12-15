@@ -992,10 +992,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@noble/ciphers@npm:^2.2.0, @noble/ciphers@npm:~2.2.0":
-  version: 2.2.0
-  resolution: "@noble/ciphers@npm:2.2.0"
-  checksum: 10/d75348aa682b41ad3e24cdd0a56c6d9ca033fb629ab93f37d6690be41c4882359b27598a11af0f5439ba82df4f9e3875dea1f875064310f68fef63cf24e3481a
+"@noble/ciphers@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "@noble/ciphers@npm:2.5.0"
+  checksum: 10/ab518439b2e81b10771bfa6c83cb043875eb92cb57137012355df6dbbcbe3ea99fa55f94f1ddec3dd86324eacd70ef83dc44393c664c98fd95233c4397ef6bc5
   languageName: node
   linkType: hard
 
@@ -1008,12 +1008,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@noble/curves@npm:2.2.0, @noble/curves@npm:^2.2.0, @noble/curves@npm:~2.2.0":
+"@noble/curves@npm:2.2.0":
   version: 2.2.0
   resolution: "@noble/curves@npm:2.2.0"
   dependencies:
     "@noble/hashes": "npm:2.2.0"
   checksum: 10/f9545e55bb8b6cdf2618c936870b9229339c90b25f129fc368b4b534e723f274e5c0daf8abca2f891bcf0a59c3b49c5ac5205899aec07f5251f545ec616e3aa9
+  languageName: node
+  linkType: hard
+
+"@noble/curves@npm:2.5.0, @noble/curves@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "@noble/curves@npm:2.5.0"
+  dependencies:
+    "@noble/hashes": "npm:2.5.0"
+  checksum: 10/6a4cb03da9efcd04fd220aecf121a605ef014e2dd9e9dab7c2c32c895609037d689267345866b002877014d0d9399092fdecef1ce2433718cbe4830efda11399
   languageName: node
   linkType: hard
 
@@ -1033,21 +1042,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@noble/hashes@npm:2.2.0, @noble/hashes@npm:^2.2.0, @noble/hashes@npm:~2.2.0":
+"@noble/hashes@npm:2.2.0":
   version: 2.2.0
   resolution: "@noble/hashes@npm:2.2.0"
   checksum: 10/b1b78bedc2a01394be047429f3d888905015fe8a09f1b7e43e0b5736b54133df62f73dcc73ede43af38e96e86156afb45b86973fdeaa95d9f0880333c3fc0907
   languageName: node
   linkType: hard
 
-"@noble/post-quantum@npm:^0.6.1":
-  version: 0.6.1
-  resolution: "@noble/post-quantum@npm:0.6.1"
+"@noble/hashes@npm:2.5.0, @noble/hashes@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "@noble/hashes@npm:2.5.0"
+  checksum: 10/dbb6ea9196e84f06a7d94477e330b45c2bfc7cd04077a615f2d2f682f4b5f87a7978386d58b973bd53bf29896c5ba66ca4c758b883226a3e23848406ef18d31b
+  languageName: node
+  linkType: hard
+
+"@noble/post-quantum@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@noble/post-quantum@npm:0.8.0"
   dependencies:
-    "@noble/ciphers": "npm:~2.2.0"
-    "@noble/curves": "npm:~2.2.0"
-    "@noble/hashes": "npm:~2.2.0"
-  checksum: 10/befe191f3a648082938e45b837fbec42f55b3f57e3bfb9efcbcf1227f633013abaa57d0a1c449e0c0fe0d5bd066bed8d433e462d3c5f019cbb3b31bfa0770fbc
+    "@noble/curves": "npm:2.5.0"
+    "@noble/hashes": "npm:2.5.0"
+  checksum: 10/218a470e87e5c68e3889d3cbe38b84ac3cb6b7ee1cc5d66fce299eab77b5fd8366d6eeb3e737827bfd748ca3f33b118701636462e928853041b760f3f7c9cb02
   languageName: node
   linkType: hard
 
@@ -1905,7 +1920,7 @@ __metadata:
     concurrently: "npm:^10.1.0"
     debug: "npm:^4.4.3"
     eslint: "npm:^10.16.0"
-    ox: "npm:^1.9.3"
+    ox: "npm:^1.10.2"
     prettier: "npm:^3.10.2"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
@@ -4664,26 +4679,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ox@npm:^1.8.8, ox@npm:^1.9.3":
-  version: 1.9.3
-  resolution: "ox@npm:1.9.3"
+"ox@npm:^1.10.2, ox@npm:^1.8.8":
+  version: 1.10.4
+  resolution: "ox@npm:1.10.4"
   dependencies:
     "@adraffy/ens-normalize.ts": "npm:^1.0.0"
-    "@noble/ciphers": "npm:^2.2.0"
-    "@noble/curves": "npm:^2.2.0"
-    "@noble/hashes": "npm:^2.2.0"
-    "@noble/post-quantum": "npm:^0.6.1"
+    "@noble/ciphers": "npm:^2.5.0"
+    "@noble/curves": "npm:^2.5.0"
+    "@noble/hashes": "npm:^2.5.0"
+    "@noble/post-quantum": "npm:^0.8.0"
     "@scure/bip32": "npm:^2.0.0"
     "@scure/bip39": "npm:^2.0.0"
     abitype: "npm:^1.3.0"
     eventemitter3: "npm:5.0.1"
     zod: "npm:^4.4.3"
   peerDependencies:
-    typescript: ">=5.4.0"
+    fastslhdsa: ^0.1.0
+    typescript: ">=5.7.0"
   peerDependenciesMeta:
+    fastslhdsa:
+      optional: true
     typescript:
       optional: true
-  checksum: 10/9235cd78e12254694ed122944bc28fdeb0e5b6e9769a668c2d49c4e132eb45bdbc9894e7c1a45c46b326befde1fe19c1ed135ff45c508a9802fbdcc2ea5d2716
+  checksum: 10/47634fb431bbf14a666c827f9fa3a33f719c2ef92ada1a2b4e56bd16a6877b7fd1b578dd5c38fabd497de582b090d74853f0681ce08d8fecec89c961de3d080d
   languageName: node
   linkType: hard
 
