@@ -57,7 +57,7 @@
 		"@seljs/types": "workspace:*",
 		"debug": "^4.4.3",
 		"ox": "^1.10.2",
-		"viem": "^2.58.10"
+		"viem": "^2.58.13"
 	},
 	"devDependencies": {
 		"@abinnovision/eslint-config-base": "^3.4.2",
