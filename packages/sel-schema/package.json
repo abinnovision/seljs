@@ -58,7 +58,7 @@
 		"prettier": "^3.10.2",
 		"ts-json-schema-generator": "^2.10.0",
 		"tsdown": "^0.22.14",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2"
 	},
