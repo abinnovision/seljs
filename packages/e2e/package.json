@@ -14,14 +14,6 @@
 		"test-unit": "vitest run --config vitest.config.ts",
 		"test-unit:watch": "vitest watch --config vitest.config.ts"
 	},
-	"lint-staged": {
-		"{{src,test}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		],
-		"{{src,test}/**/*,*}.{t,j}s{,x}": [
-			"eslint --fix"
-		]
-	},
 	"dependencies": {
 		"@seljs-internal/fixtures": "workspace:*",
 		"@seljs/checker": "workspace:*",

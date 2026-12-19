@@ -12,7 +12,6 @@
 		"fix": "concurrently 'yarn:format:fix' 'turbo fix'",
 		"format:check": "prettier --check '{*,.github/**/*}.{json{,5},md,y{,a}ml}'",
 		"format:fix": "prettier --write '{*,.github/**/*}.{json{,5},md,y{,a}ml}'",
-		"postinstall": "husky install",
 		"sort:check": "sort-package-json '{apps,packages}/**!(node_modules)/package.json' 'package.json' --check",
 		"sort:fix": "sort-package-json '{apps,packages}/**!(node_modules)/package.json' 'package.json'",
 		"start:dev": "turbo watch start:dev",
@@ -21,32 +20,16 @@
 		"test-integration": "turbo run build && vitest run --project '*#integration'",
 		"test-unit": "turbo run build && vitest run --project '*#unit'"
 	},
-	"commitlint": {
-		"extends": [
-			"@abinnovision/commitlint-config"
-		]
-	},
-	"lint-staged": {
-		"{*,.github/**/*}.{json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		],
-		"**/package.json": [
-			"sort-package-json"
-		]
-	},
 	"prettier": "@abinnovision/prettier-config",
 	"resolutions": {
 		"@marcbachmann/cel-js": "7.5.3"
 	},
 	"devDependencies": {
-		"@abinnovision/commitlint-config": "^2.3.1",
 		"@abinnovision/prettier-config": "^2.2.0",
 		"@arethetypeswrong/core": "^0.18.5",
-		"@commitlint/cli": "^21.3.0",
 		"@vitest/coverage-v8": "^5.1.2",
 		"concurrently": "^10.1.0",
-		"husky": "^9.1.7",
-		"lint-staged": "^17.7.0",
+		"jiti": "^2.6.1",
 		"prettier": "^3.10.2",
 		"publint": "^0.3.25",
 		"rimraf": "^6.1.5",

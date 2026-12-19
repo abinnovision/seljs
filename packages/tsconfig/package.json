@@ -12,11 +12,6 @@
 		"format:check": "prettier --check '*.{json{,5},md,y{,a}ml}'",
 		"format:fix": "prettier --write '*.{json{,5},md,y{,a}ml}'"
 	},
-	"lint-staged": {
-		"*.{json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		]
-	},
 	"prettier": "@abinnovision/prettier-config",
 	"devDependencies": {
 		"prettier": "^3.10.2",
