@@ -39,14 +39,6 @@
 		"test-unit:watch": "vitest watch",
 		"typecheck": "tsc --noEmit"
 	},
-	"lint-staged": {
-		"{{src,test}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		],
-		"{{src,test}/**/*,*}.{t,j}s{,x}": [
-			"eslint --fix"
-		]
-	},
 	"dependencies": {
 		"@seljs/common": "workspace:*",
 		"@seljs/schema": "workspace:*",
