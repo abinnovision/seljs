@@ -1,5 +1,36 @@
 # Changelog
 
+## [1.6.1](https://github.com/abinnovision/seljs/compare/runtime-v1.6.0...runtime-v1.6.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump ox from 1.9.0 to 1.9.1 in the production-dependencies group ([#261](https://github.com/abinnovision/seljs/issues/261)) ([1ebadfa](https://github.com/abinnovision/seljs/commit/1ebadfa674300fd16fae116f3627026785a36e61))
+* **deps:** bump ox from 1.9.3 to 1.10.2 in the production-dependencies group ([#270](https://github.com/abinnovision/seljs/issues/270)) ([37098f7](https://github.com/abinnovision/seljs/commit/37098f7d403ebaaa1adec7a8ca41aefe783cf483))
+* **deps:** bump the production-dependencies group with 2 updates ([#237](https://github.com/abinnovision/seljs/issues/237)) ([2b951c8](https://github.com/abinnovision/seljs/commit/2b951c806c8106977e452b9ea1d066e4a5357162))
+* **deps:** bump the production-dependencies group with 2 updates ([#245](https://github.com/abinnovision/seljs/issues/245)) ([5c35ae0](https://github.com/abinnovision/seljs/commit/5c35ae02ff1907885eb701516b3d53c9df9161b9))
+* **deps:** bump the production-dependencies group with 2 updates ([#248](https://github.com/abinnovision/seljs/issues/248)) ([30ded8b](https://github.com/abinnovision/seljs/commit/30ded8b937fa009f73dedf15394daeee93013738))
+* **deps:** bump the production-dependencies group with 2 updates ([#250](https://github.com/abinnovision/seljs/issues/250)) ([792ecd2](https://github.com/abinnovision/seljs/commit/792ecd2cac28515088e5c013471f862ec04d2c5c))
+* **deps:** bump the production-dependencies group with 2 updates ([#266](https://github.com/abinnovision/seljs/issues/266)) ([a7e378f](https://github.com/abinnovision/seljs/commit/a7e378f835eb0cac95fd70d52e360357417b4aa5))
+* **deps:** bump the production-dependencies group with 2 updates ([#271](https://github.com/abinnovision/seljs/issues/271)) ([5fa642b](https://github.com/abinnovision/seljs/commit/5fa642b160f59129da56a3526c2911daa118f354))
+* **deps:** bump the production-dependencies group with 6 updates ([#255](https://github.com/abinnovision/seljs/issues/255)) ([da7924f](https://github.com/abinnovision/seljs/commit/da7924fbcd40c68e439c779e310d4ed1c5fca8b4))
+* **deps:** bump viem from 2.57.18 to 2.57.19 in the production-dependencies group ([#239](https://github.com/abinnovision/seljs/issues/239)) ([f4b77e1](https://github.com/abinnovision/seljs/commit/f4b77e13f90d97df245794a15b6a2108160f2ab8))
+* **deps:** bump viem from 2.57.19 to 2.57.20 in the production-dependencies group ([#244](https://github.com/abinnovision/seljs/issues/244)) ([d0baa12](https://github.com/abinnovision/seljs/commit/d0baa1284c20c45f2bf0f995cbf0c3203e4483e6))
+* **deps:** bump viem from 2.58.0 to 2.58.1 in the production-dependencies group across 1 directory ([#247](https://github.com/abinnovision/seljs/issues/247)) ([8f639bc](https://github.com/abinnovision/seljs/commit/8f639bc8df36072c94e6fca1ec3ff2dc16cdd090))
+* **deps:** bump viem from 2.58.6 to 2.58.7 in the production-dependencies group ([#256](https://github.com/abinnovision/seljs/issues/256)) ([b35b634](https://github.com/abinnovision/seljs/commit/b35b634ea1d2f5157dd4a5b0ef7c8b3281f603b2))
+* **deps:** bump viem from 2.58.7 to 2.58.8 in the production-dependencies group ([#258](https://github.com/abinnovision/seljs/issues/258)) ([8fba178](https://github.com/abinnovision/seljs/commit/8fba178a1934caae6b1bd07e96d88c7bcd9244c0))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @seljs/checker bumped to 1.6.1
+    * @seljs/common bumped to 1.6.1
+    * @seljs/env bumped to 1.6.1
+    * @seljs/schema bumped to 1.6.1
+    * @seljs/types bumped to 1.6.1
+
 ## [1.6.0](https://github.com/abinnovision/seljs/compare/runtime-v1.5.0...runtime-v1.6.0) (2026-11-12)
 
 
