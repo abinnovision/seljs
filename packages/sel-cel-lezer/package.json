@@ -43,7 +43,7 @@
 	"dependencies": {
 		"@codemirror/language": "^6.13.1",
 		"@lezer/highlight": "^1.2.5",
-		"@lezer/lr": "^1.4.13"
+		"@lezer/lr": "^1.4.14"
 	},
 	"devDependencies": {
 		"@abinnovision/eslint-config-base": "^3.4.2",
