@@ -58,7 +58,7 @@
 		"@seljs-internal/tsconfig": "workspace:^",
 		"eslint": "^10.17.0",
 		"jsdom": "^31.3.0",
-		"prettier": "^3.10.2",
+		"prettier": "^3.10.3",
 		"tsdown": "^0.22.14",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2"
