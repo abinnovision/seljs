@@ -225,15 +225,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.42.0, @codemirror/view@npm:^6.44.3":
-  version: 6.44.3
-  resolution: "@codemirror/view@npm:6.44.3"
+"@codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.42.0, @codemirror/view@npm:^6.44.4":
+  version: 6.44.5
+  resolution: "@codemirror/view@npm:6.44.5"
   dependencies:
     "@codemirror/state": "npm:^6.7.0"
     crelt: "npm:^1.0.6"
     style-mod: "npm:^4.1.0"
     w3c-keyname: "npm:^2.2.4"
-  checksum: 10/ed02579bfcbb84db02d08861fdc8f30acee765b84e1dc54fbb402ed0b878c808f6dec174a243fc35909123107599e817b0ad22eac71122fc9748ab597dc0958d
+  checksum: 10/8ae7bd6df2f98f1aa51d8e5295d5169515ae90022f0689e5c9df9b66dba490716f7d64a4bfadebf36486d777d7b6a19548e2dc0ccd8cf5c001291f5de8e05f83
   languageName: node
   linkType: hard
 
@@ -1491,7 +1491,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -1541,7 +1541,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -1581,7 +1581,7 @@ __metadata:
     eslint: "npm:^10.17.0"
     prettier: "npm:^3.10.3"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   languageName: unknown
@@ -1613,7 +1613,7 @@ __metadata:
     storybook: "npm:^11.0.7"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vite: "npm:^8.4.4"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
@@ -1634,7 +1634,7 @@ __metadata:
     "@codemirror/language": "npm:^6.13.1"
     "@codemirror/lint": "npm:^6.9.8"
     "@codemirror/state": "npm:^6.7.6"
-    "@codemirror/view": "npm:^6.44.3"
+    "@codemirror/view": "npm:^6.44.4"
     "@lezer/common": "npm:^1.5.7"
     "@lezer/highlight": "npm:^1.2.5"
     "@seljs-internal/tsconfig": "workspace:^"
@@ -1665,7 +1665,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vitest: "npm:^5.1.2"
   languageName: unknown
   linkType: soft
@@ -1710,7 +1710,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     tsdown: "npm:^0.22.14"
     typescript: "npm:^6.0.3"
-    viem: "npm:^2.58.14"
+    viem: "npm:^2.58.15"
     vitest: "npm:^5.1.2"
     zod: "npm:^4.6.7"
   peerDependencies:
@@ -4202,9 +4202,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ox@npm:0.16.7":
-  version: 0.16.7
-  resolution: "ox@npm:0.16.7"
+"ox@npm:0.16.9":
+  version: 0.16.9
+  resolution: "ox@npm:0.16.9"
   dependencies:
     "@adraffy/ens-normalize": "npm:^1.11.0"
     "@noble/ciphers": "npm:^1.3.0"
@@ -4223,7 +4223,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/dc52270c00e9fcb2c31f706a2782c422379166cb3b960d4a7550feacb9105d0dc2bc033f75e9c1e60c8d8f1b71a467a31ad8a2b5637498d8ebfa8c6230db5f4a
+  checksum: 10/81327b4ca3ea443039b7f66196dda72131fd0dc110ed64fd3674398bac59f55892fbe996b103303f5ca293e1ab37377d4eec60d18dbad49428de8d48327f99c6
   languageName: node
   linkType: hard
 
@@ -5447,9 +5447,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"viem@npm:^2.58.14":
-  version: 2.58.14
-  resolution: "viem@npm:2.58.14"
+"viem@npm:^2.58.15":
+  version: 2.58.15
+  resolution: "viem@npm:2.58.15"
   dependencies:
     "@noble/curves": "npm:1.9.1"
     "@noble/hashes": "npm:1.8.0"
@@ -5457,7 +5457,7 @@ __metadata:
     "@scure/bip39": "npm:1.6.0"
     abitype: "npm:1.2.3"
     isows: "npm:1.0.7"
-    ox: "npm:0.16.7"
+    ox: "npm:0.16.9"
     ws: "npm:8.23.1"
   peerDependencies:
     mppx: ">=0.17.0"
@@ -5467,7 +5467,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/36a0786bcc223dba7e03ef6ead5bf831b7df91635d04317cc0194aa6ea0010b469d4a5aca63907d310a6f066b2f5efdc3b48271411af7e3b88010b25b4274025
+  checksum: 10/20b2e1742024ecb86014268ad563ff7cdc6853f07c579bdfb0fe18d582c8dd3bed68021ac9d294f219ad9934adf062bdbd949e8847ae035db938e1c510d4b0fe
   languageName: node
   linkType: hard
 
