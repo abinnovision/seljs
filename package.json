@@ -32,8 +32,8 @@
 		"jiti": "^2.6.1",
 		"prettier": "^3.10.3",
 		"publint": "^0.3.25",
-		"rimraf": "^6.1.5",
-		"sort-package-json": "^4.1.0",
+		"rimraf": "^6.1.6",
+		"sort-package-json": "^4.2.1",
 		"turbo": "^2.11.17",
 		"vitest": "^5.1.2"
 	},
